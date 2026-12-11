@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Institute dashboard | SKILLSYNC</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dash" data-role="institute">
+<header class="top" id="top"></header>
+<div class="dash-head" id="head"></div>
+<main class="wrap dash"><div class="panel"><h2>Add a course</h2><form id="add" novalidate><div class="grid">
+<div><label for="cname">Course name</label><input id="cname"></div><div><label for="district">District</label><select id="district"></select></div>
+<div><label for="weeks">Duration (weeks)</label><input id="weeks" type="number" min="1" value="8"></div><div><label for="seats">Seats</label><input id="seats" type="number" min="1" value="30"></div></div>
+<label>Skills this course teaches</label><div class="chips" id="pick"></div><button class="btn">Add course</button><p class="error" id="error" role="alert"></p></form></div>
+<div class="panel"><h2>Your courses</h2><div class="scroll"><table><thead><tr><th>Course</th><th>District</th><th>Skills</th><th>Weeks</th><th>Seats</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="panel"><h2>Skill mapping</h2><div id="map"></div></div></main>
+<footer>SKILLSYNC: Learn, Align, Grow. Student project demo with sample data, not an official government website.</footer>
+<script src="js/data.js"></script><script src="js/i18n.js"></script><script src="js/app.js"></script><script src="js/dash.js"></script><script src="js/assistant.js"></script>
+</body>
+</html>

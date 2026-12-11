@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student dashboard | SKILLSYNC</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dash" data-role="student">
+<header class="top" id="top"></header>
+<div class="dash-head" id="head"></div>
+<main class="wrap dash"><div class="grid"><div class="panel"><h2>Your skills</h2><label for="job">Job role you want</label><select id="job"></select><label>Tap the skills you already have</label><div class="chips" id="skills"></div></div>
+<div class="panel" style="text-align:center"><h2>Skill match</h2><div class="eye" id="eye"><div><b id="pct"></b></div></div><p id="matchText"></p></div>
+<div class="panel"><h2>Missing skills</h2><div class="chips" id="missing"></div></div></div>
+<h2>Courses for your missing skills</h2><div class="grid" id="courses"></div></main>
+<footer>SKILLSYNC: Learn, Align, Grow. Student project demo with sample data, not an official government website.</footer>
+<script src="js/data.js"></script><script src="js/i18n.js"></script><script src="js/app.js"></script><script src="js/dash.js"></script><script src="js/assistant.js"></script>
+</body>
+</html>
